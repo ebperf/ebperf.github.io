@@ -1,0 +1,57 @@
+# Site Configuration
+title: "minimal-github-blog"
+author: "Evgeniy"
+description: "Минималистичный блог на GitHub Pages"
+url: "https://ebperf.github.io"
+baseurl: ""
+lang: "ru"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - Makefile
+  - README.md
+
+# Collections
+collections:
+  pages:
+    output: true
+    permalink: /:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Evgeniy"
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: "page"
+
+# Pagination
+paginate: 10
+paginate_path: "/page:num/"
+
+# Theme settings
+theme: null
+
+# SEO
+twitter:
+  username: ""
+github:
+  username: "ebperf"
