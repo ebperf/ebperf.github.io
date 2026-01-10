@@ -1,7 +1,7 @@
 # Site Configuration
-title: "minimal-github-blog"
+title: "Личный блог"
 author: "Evgeniy"
-description: "Минималистичный блог на GitHub Pages"
+description: "Про айти, про жизнь, про все"
 url: "https://ebperf.github.io"
 baseurl: ""
 lang: "ru"
