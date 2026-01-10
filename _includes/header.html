@@ -1,11 +1,9 @@
 <header class="site-header">
-  <div class="container">
-    <div class="header-content">
-      <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
-      {% include nav.html %}
-      <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
-        <span class="theme-icon">🌙</span>
-      </button>
-    </div>
+  <div class="header-content">
+    <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
+    {% include nav.html %}
+    <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+      <span class="theme-icon">🌙</span>
+    </button>
   </div>
 </header>
